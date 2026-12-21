@@ -56,6 +56,12 @@ Interested in Artificial Intelligence, Data Analytics, Machine Learning, and sol
 - **GitHub:** [javeria-faisal-20](https://github.com/javeria-faisal-20)
 - **Location:** Taxila, Pakistan
 
+1. Foodpanda Data Analysis:
+https://github.com/javeria-faisal-20/Foodpanda-Data-Analysis
+
+2. Salary Data Analysis:
+https://github.com/javeria-faisal-20/Salary-Data-Analysis
+
 ---
 
 *Focused on continuous learning and developing practical skills in Data Science and Artificial Intelligence.*

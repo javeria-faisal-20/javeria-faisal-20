@@ -1,110 +1,61 @@
-# Hi, I'm Javeria Faisal! 👋
+# Javeria Faisal
 
-🎓 **Data Science Student | AI Specialist Intern | Aspiring Data Scientist**
+**Data Science Student | AI Specialist Intern | Aspiring Data Scientist**
 
-I'm a 3rd-semester Data Science student at **Pak-Austria Fachhochschule** with an interest in Artificial Intelligence, Data Analytics, and Machine Learning.
+I am a 3rd-semester BS Data Science student at **Pak-Austria Fachhochschule: Institute of Applied Sciences and Technology (PAF-IAST)**, Taxila, Pakistan.
 
-I enjoy working with datasets, discovering patterns, solving analytical problems, and building practical projects using Python and data science tools. I am continuously learning and improving my technical skills through academic assignments and hands-on experience.
+Interested in Artificial Intelligence, Data Analytics, Machine Learning, and solving real-world problems through data.
 
-## 🎓 Education
+## Education
 - **Degree:** BS Data Science
-- **University:** Pak-Austria Fachhochschule
-- **Current Semester:** 3rd Semester
+- **University:** Pak-Austria Fachhochschule (PAF-IAST)
+- **Semester:** 3rd Semester
+- **Location:** Taxila, Pakistan
 
-## 💼 Experience
-- **AI Specialist Intern**
-  - Gaining exposure to Artificial Intelligence and its practical applications.
+## Experience
+**AI Specialist Intern**
 
-## 💻 Technical Skills
+## Technical Skills
 
-**Programming Languages**
-- Python
+- **Programming:** Python
+- **Libraries:** NumPy, Pandas, Matplotlib, Seaborn, Scikit-learn
+- **Development Tools:** Jupyter Notebook, Visual Studio Code, Git, GitHub
+- **Other Tools:** Microsoft Excel, Microsoft PowerPoint
+- **Data Analytics:** Data Cleaning, Data Preprocessing, EDA, Data Visualization, Data Interpretation
+- **Machine Learning:** KNN, Train-Test Split, StandardScaler, Model Evaluation
 
-**Python Libraries & Frameworks**
-- NumPy
-- Pandas
-- Matplotlib
-- Seaborn
-- Scikit-learn
-
-## 📐 Mathematical & Statistical Foundations
-
-**Mathematics**
-- Calculus (Differential & Integral)
+## Mathematics & Statistics
+- Differential and Integral Calculus
 - Discrete Mathematics
-- Mathematical Logic
-- Sets, Relations & Functions
-- Combinatorics
-
-**Statistics & Probability**
-- Probability Theory
-- Random Variables & Probability Distributions
-- Descriptive Statistics
-- Applied Statistics
+- Probability Theory and Distributions
+- Descriptive and Applied Statistics
 - Statistical Inference
-- Correlation & Regression
-- Data Interpretation
-
-**Core Strengths**
+- Correlation and Regression
 - Mathematical Reasoning
-- Statistical Thinking
-- Analytical Problem Solving
 - Quantitative Analysis
-**Development Tools & Platforms**
-- Jupyter Notebook
-- Visual Studio Code (VS Code)
-- Git
-- GitHub
 
-**Data Science & Analytics**
-- Data Cleaning
-- Data Preprocessing
-- Exploratory Data Analysis (EDA)
-- Data Manipulation
-- Data Visualization
-- Missing Value Treatment
-- Data Transformation
-- Statistical Analysis
-- Feature Scaling
+## Academic Projects
+- **Foodpanda Dataset Analysis:** Data Cleaning and Exploratory Data Analysis.
+- **Salary Data Analysis:** Data Exploration and Statistical Analysis using Python.
+- **Machine Learning:** KNN Classification and Model Evaluation.
 
-**Machine Learning**
-- K-Nearest Neighbors (KNN)
-- Model Training and Prediction
-- Train-Test Split
-- StandardScaler
-- Confusion Matrix
-- Model Evaluation
-
-**Other Tools**
-- Microsoft Excel
-- Microsoft PowerPoint
-
-## 📂 Academic & Practical Projects
-
-- **Foodpanda Dataset Analysis:** Data cleaning, preprocessing, and exploratory data analysis.
-- **Salary Data Analysis:** Working with datasets and performing data analysis using Python.
-- **Data Cleaning Projects:** Handling missing values, correcting data types, and removing inconsistent entries.
-- **Machine Learning Projects:** Implementing KNN classification and evaluating model performance.
-
-## 🌱 Currently Learning
-- Advanced Python for Data Science
+## Currently Learning
+- Advanced Python
 - Machine Learning
 - Artificial Intelligence
 - Data Analytics
-- Data Visualization
 
-## 🎯 Areas of Interest
-- Data Science
-- Artificial Intelligence
-- Machine Learning
-- Data Analytics
-- Predictive Modeling
+## Core Strengths
+- Mathematical and Statistical Reasoning
+- Analytical Thinking
+- Logical Reasoning
+- Problem Solving
 
-## 📫 Connect With Me
-
+## Contact
+- **Email:** B25F0634DS025@paf-iast.edu.pk
 - **GitHub:** [javeria-faisal-20](https://github.com/javeria-faisal-20)
 - **Location:** Taxila, Pakistan
 
 ---
 
-⭐ *Learning, building, and growing in the world of Data Science and AI.*
+*Focused on continuous learning and developing practical skills in Data Science and Artificial Intelligence.*

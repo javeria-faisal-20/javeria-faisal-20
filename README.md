@@ -27,6 +27,29 @@ I enjoy working with datasets, discovering patterns, solving analytical problems
 - Seaborn
 - Scikit-learn
 
+## 📐 Mathematical & Statistical Foundations
+
+**Mathematics**
+- Calculus (Differential & Integral)
+- Discrete Mathematics
+- Mathematical Logic
+- Sets, Relations & Functions
+- Combinatorics
+
+**Statistics & Probability**
+- Probability Theory
+- Random Variables & Probability Distributions
+- Descriptive Statistics
+- Applied Statistics
+- Statistical Inference
+- Correlation & Regression
+- Data Interpretation
+
+**Core Strengths**
+- Mathematical Reasoning
+- Statistical Thinking
+- Analytical Problem Solving
+- Quantitative Analysis
 **Development Tools & Platforms**
 - Jupyter Notebook
 - Visual Studio Code (VS Code)
